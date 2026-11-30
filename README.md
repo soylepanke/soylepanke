@@ -4,7 +4,7 @@ Creative director and motion designer. I build small, open tools for the gap bet
 
 **A motion toolkit**, five repos that work together:
 
-| | |
+| Repo | What it does |
 | --- | --- |
 | [**motion-tokens**](https://github.com/soylepanke/motion-tokens) | Easings, durations and springs from one file, exported to CSS, Tailwind, GSAP, Motion, Remotion and After Effects. [Playground →](https://soylepanke.github.io/motion-tokens/) |
 | [**web-motion-recipes**](https://github.com/soylepanke/web-motion-recipes) | 14 copy-paste web animations, native CSS first, reduced-motion ready. [Gallery →](https://soylepanke.github.io/web-motion-recipes/) |
